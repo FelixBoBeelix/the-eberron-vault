@@ -15,7 +15,7 @@ attunement: "Yes"
 ---
 ### Description
 
-To attune to this symbiont, you must hold it against the skin behind your ear for the entire attunement period, whereupon it burrows into your head and bonds to your skull. While the earworm is inside you, you can speak, read, and write Deep Speech.
+To attune to this symbiont, you must hold it against the skin behind your ear for the entire attunement period, whereupon it burrows into your head and bonds to your skull. While the earworm is inside you, you can speak, read, and write [[Languages of Eberron|Deep Speech]].
 
 ***Spells.*** The *earworm* has 4 charges. You can cast the following spells from it, expending the necessary number of charges (spell save DC 15): *[[Detect Thoughts]]* (2 charges), or *[[Dissonant Whispers]]* (1 charge). Each time you use the *earworm* to cast the *[[Detect Thoughts]]* spell, it sends the information gleaned to the nearest [[Daelkyr]], or to the next nearest *earworm* until it reaches a [[Daelkyr]]. 
 

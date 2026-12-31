@@ -15,7 +15,7 @@ attunement: "Yes"
 ---
 ### Description
 
-This symbiotic crown is carved from dark purple and mauve stone, with ten points like stalks set with gemstones resembling the eyestalks of a [[beholder]]. To attune to this item, you must wear it on your head for the entire attunement period, during which the crown's hidden tendrils burrow into your scalp to bond with your skull. 
+This symbiotic crown is carved from dark purple and mauve stone, with ten points like stalks set with gemstones resembling the eyestalks of a [[Beholders|beholder]]. To attune to this item, you must wear it on your head for the entire attunement period, during which the crown's hidden tendrils burrow into your scalp to bond with your skull. 
 
 While wearing the crown, you can see normally in darkness, both magical and nonmagical, to a distance of 120 feet.
 

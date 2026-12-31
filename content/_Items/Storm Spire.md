@@ -15,4 +15,4 @@ attunement:
 ---
 ### Description
 
-This eldritch machine can only be controlled by creatures that bear the [[Mark of the Storm]]. Storm spires allow [[House Lyrandar]] to influence the weather, which can be a boon for the local population or a curse if a [[House Lyrandar]] baron chooses to demand payment for ideal weather.
+This eldritch machine can only be controlled by creatures that bear the [[Mark of Storms]]. Storm spires allow [[House Lyrandar]] to influence the weather, which can be a boon for the local population or a curse if a [[House Lyrandar]] baron chooses to demand payment for ideal weather.

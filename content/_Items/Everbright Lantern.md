@@ -2,7 +2,7 @@
 title: Everbright Lantern
 cover: _Vault assets/Images/everbright_lantern.jpg
 avatar: _Vault assets/Images/everbright_lantern.jpg
-dg-publish:
+dg-publish: true
 ---
 ```item
 image: _Vault assets/Images/everbright_lantern.jpg

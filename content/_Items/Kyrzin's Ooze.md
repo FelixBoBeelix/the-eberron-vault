@@ -25,4 +25,4 @@ This opalescent, symbiotic goo comes sealed in a jar and slowly shifts and moves
 
 ***Symbiotic Nature.*** The ooze can't be removed from you while you're attuned to it, and you can't voluntarily end your attunement to it. If you're targeted by a spell that ends a curse, your attunement to the ooze ends, as it seeps out of you.
 
-If you die while the ooze is inside you, it bursts out and engulfs you, turning your corpse into a [[black pudding]] allied with the [[Daelkyr]] (see the *Monster Manual* for the black pudding's stat
+If you die while the ooze is inside you, it bursts out and engulfs you, turning your corpse into a [[Black Pudding]] allied with the [[Daelkyr]] (see the *Monster Manual* for the black pudding's stat

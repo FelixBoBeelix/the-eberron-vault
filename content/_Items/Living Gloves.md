@@ -19,7 +19,7 @@ These symbiotic gloves--made of thin chitin and sinew--pulse with a life of thei
 
 While attuned to these gloves, you gain one of the following proficiencies (your choice when you attune to the gloves):
 - Sleight of Hand
-- [[Thieves' Tools]]
+- Thieves' Tools
 - One kind of artisan's tools of your choice
 - One kind of musical instrument of your choice
 

@@ -1,15 +1,15 @@
 ---
 title: The Eberron Vault
-dg-publish: false
+dg-publish: true
+dg-home: true
 ---
-
 Welcome to the vault! 
 
 There's a saying about the world of Eberron: Anything that exists in Dungeons & Dragons can exist in Eberron. Every DM's Eberron is different. 
 
 As it is, Eberron comes out of the box with some differences in official canon that pertain to the histories and portrayals of certain races, places, languages, etc., and those will mostly hold up at our table. This vault exists to answer questions about what is and isn't different in our Eberron. You'll notice a lot of the information here is available online, but I have consolidated what is relevant to our table into this vault, so please reference this vault first when you have questions. You can find everything you need using the sidebar to the left or the search bar above it.
 
-There will certainly be further customizations to the canon of our Eberron, and for the sake of not spoiling certain surprises, not all of them will be explicitly listed within this database until after they've been revealed at the table. For this reason, it's best not to assume you already know everything about this world! 
+This vault will be a constant work in progress. There will be further customizations to the canon of our Eberron over time, and for the sake of not spoiling certain surprises, some things will not be explicitly listed until after they've been revealed at the table. For this reason, it's best not to assume you already know everything about this world! 
 
 Be sure you're up to snuff regarding your character's story in the context of this Eberron. [[Character Creation]] is a good jumping-off point for reviewing character build details.
 

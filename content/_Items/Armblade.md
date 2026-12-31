@@ -17,4 +17,4 @@ attunement: Yes (by a warforged)
 
 An *amrblade* is a magic weapon that attaches to your arm, becoming inseparable from you as long as you're attuned to it. To attune to this item, you must hold it against your forearm for the enitre attunement periods.
 
-As a bonus action, you can retract the  *armblade* into your forearm or extend it from there. While it is extended, you can use the weapon as if you were holding it, and you can't use that hand for other purposes.
+As a bonus action, you can retract the *armblade*  into your forearm or extend it from there. While it is extended, you can use the weapon as if you were holding it, and you can't use that hand for other purposes.
