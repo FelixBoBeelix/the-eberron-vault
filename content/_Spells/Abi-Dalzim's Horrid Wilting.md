@@ -13,7 +13,7 @@ range_area: 150 ft. (30 ft. cube )
 components: "V, S, M, a bit of sponge"
 duration: Instantaneous
 school: Necromancy
-attack_save: CON
+attack_save: CON save
 damage_effect: Necrotic
 available_for: Sorcerer, Wizard
 ```

@@ -13,7 +13,7 @@ range_area: 30 ft. (30 ft. line)
 components: "V, S, M, a red dragon scale"
 duration: Instantaneous
 school: Evocation
-attack_save: DEX
+attack_save: DEX save
 damage_effect: Fire
 available_for: Sorcerer, Wizard
 ```

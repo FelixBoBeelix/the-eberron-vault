@@ -13,7 +13,7 @@ range_area: 60 ft. (5 ft. sphere)
 components: "V, S"
 duration: Instantaneous
 school: Evocation
-attack_save: DEX
+attack_save: DEX save
 damage_effect: Acid
 available_for: "Sorcerer, Wizard, Artificer, Magus, Evoker, Mage"
 ```
