@@ -44,6 +44,6 @@ As a gnome character from the Five Nations, you might have a network of connecti
 
 ### **Gnomes and Dragonmarks**
 
-The [[Mark of Scribing]] has historically appeared among the gnomes of [[House Sivis]]. The gnomes of this house were among the first of their kind to leave [[Zilargo]] and live in [[human]] lands. They love bureaucracy and intrigue as much as the gnomes of their homeland, but they have carefully cultivated a reputation for impartiality and secrecy, since their services rely on trust.
+The [[Mark of Scribing]] has historically appeared among the gnomes of [[House Sivis]]. The gnomes of this house were among the first of their kind to leave [[Zilargo]] and live in [[Humans|human]] lands. They love bureaucracy and intrigue as much as the gnomes of their homeland, but they have carefully cultivated a reputation for impartiality and secrecy, since their services rely on trust.
 
 Today, [[House Sivis]] provides avenues of communication across [[Khorvaire]]. Translation, mediation, interpreting, and legal advocacy all fall within [[House Sivis]]’s broad purview, and they maintain the network of message stations that allow cross-continent communication.

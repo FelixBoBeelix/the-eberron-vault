@@ -2,6 +2,17 @@
 dg-home: true
 dg-publish: true
 ---
+#### **Playable Species**
+
+|     |                 |                |                        |
+| --- | --------------- | -------------- | ---------------------- |
+|     | [[Changelings]] | [[Goblinoids]] | [[Ogres]]              |
+|     | [[Dragonborn]]  | [[Half-Elves]] | [[Orcs and Half-Orcs]] |
+|     | [[Dwarves]]     | [[Halflings]]  | [[Shifters]]           |
+|     | [[Elves]]       | [[Humans]]     | [[Tieflings]]          |
+|     | [[Gnomes]]      | [[Kalashtar]]  | [[Warforged]]          |
+
+
 #### **CLASSES**
 
 |     |               |              |            |
@@ -12,6 +23,7 @@ dg-publish: true
 |     | [[Cleric]]    | [[Rogue]]    |            |
 |     | [[Druid]]     | [[Sorcerer]] |            |
 |     | [[Fighter]]   | [[Warlock]]  |            |
+
 
 #### **BACKGROUNDS**
 

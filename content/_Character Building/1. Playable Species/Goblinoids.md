@@ -8,7 +8,7 @@ The goblinoid species — goblins, hobgoblins, and bugbears — were once the do
 
 ### **City Goblins**
 
-Goblins dwell in most of the major cities of the Five Nations. When [[Human]] first came to [[Khorvaire]], they enslaved many goblins and built their cities on the foundations of [[Dhakaani]] ruins. [[Galifar]] ended the practice of slavery, and these goblins are now citizens of the Five Nations. Gifted goblins can be found in all walks of life, and goblins served in the armies of the Five Nations during the [[Last War]].
+Goblins dwell in most of the major cities of the Five Nations. When [[Humans]] first came to [[Khorvaire]], they enslaved many goblins and built their cities on the foundations of [[Dhakaani]] ruins. [[Galifar]] ended the practice of slavery, and these goblins are now citizens of the Five Nations. Gifted goblins can be found in all walks of life, and goblins served in the armies of the Five Nations during the [[Last War]].
 
 ### **The Ghaal’dar**
 
