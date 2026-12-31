@@ -27,8 +27,6 @@ dg-publish: true
 
 #### **BACKGROUNDS**
 
-*IMPORTANT NOTE:* *If your character is dragonmarked, be sure to review the recent updates to dragonmarks, as they no longer work the way they used to. This campaign will be run on the updated rules, so it may be necessary to reconsider your character's background/feat trajectory, or whether you still want them to bear a dragonmark.*
-
 |     |                   |                          |                         |              |
 | --- | ----------------- | ------------------------ | ----------------------- | ------------ |
 |     | [[Aberrant Heir]] | [[House Agent]]          | [[House Phiarlan Heir]] | [[Sailor]]   |
