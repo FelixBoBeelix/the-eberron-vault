@@ -8,11 +8,11 @@ The goblinoid species — goblins, hobgoblins, and bugbears — were once the do
 
 ### **City Goblins**
 
-Goblins dwell in most of the major cities of the Five Nations. When [[Humans]] first came to [[Khorvaire]], they enslaved many goblins and built their cities on the foundations of [[Dhakaani]] ruins. [[Galifar]] ended the practice of slavery, and these goblins are now citizens of the Five Nations. Gifted goblins can be found in all walks of life, and goblins served in the armies of the Five Nations during the [[Last War]].
+Goblins dwell in most of the major cities of the Five Nations. When [[Humans]] first came to [[Khorvaire]], they enslaved many goblins and built their cities on the foundations of [[Dhakaan|Dhakaani]] ruins. [[Galifar]] ended the practice of slavery, and these goblins are now citizens of the Five Nations. Gifted goblins can be found in all walks of life, and goblins served in the armies of the Five Nations during the [[Last War]].
 
 ### **The Ghaal’dar**
 
-The Ghaal’dar tribes arose from the remnants of the [[Dhakaani]] Empire. Hobgoblins are the leaders of the Ghaal’dar, enforcing their will on their goblin and bugbear peers. The history of the Ghaal’dar is filled with strife; when they weren’t fighting [[Galifar]] or [[Zilargo]], the tribes usually turned on one another. This came to an end with the [[Last War]]. [[House Deneith]] hired Ghaal’dar mercenaries, and this gave focus to the divided tribes. A brilliant hobgoblin, [[Haruuc]], united the Ghaal’dar, and under his leadership they seized control of what is now [[Darguun]]. The aging [[Lhesh Haruuc]] remains as the ruler of [[Darguun]], and many fear that his death could throw the region into chaos.
+The Ghaal’dar tribes arose from the remnants of the [[Dhakaan|Dhakaani]] Empire. Hobgoblins are the leaders of the Ghaal’dar, enforcing their will on their goblin and bugbear peers. The history of the Ghaal’dar is filled with strife; when they weren’t fighting [[Galifar]] or [[Zilargo]], the tribes usually turned on one another. This came to an end with the [[Last War]]. [[House Deneith]] hired Ghaal’dar mercenaries, and this gave focus to the divided tribes. A brilliant hobgoblin, [[Lhesh Haruuc|Haruuc]], united the Ghaal’dar, and under his leadership they seized control of what is now [[Darguun]]. The aging [[Lhesh Haruuc]] remains as the ruler of [[Darguun]], and many fear that his death could throw the region into chaos.
 
 As a Ghaal’dar goblinoid, you hold your place through cunning and strength. You may have been a former mercenary now seeking adventure. You could be working as an emissary for one of the Ghaal’dar tribes or even [[Lhesh Haruuc]] himself. Or you could have been driven from your tribe by the actions of a rival; perhaps you’re seeking allies to reclaim your birthright.
 
@@ -20,15 +20,15 @@ As a Ghaal’dar goblinoid, you hold your place through cunning and strength. Yo
 
 The Marguul bugbears threw off the yoke of the Ghaal’dar long ago, seizing territory in the Seawall Mountains in the south of [[Darguun]]. They are infamous raiders, and while they have brokered a truce with the Ghaal’dar, anyone venturing into the [[Seawall Mountains]] had best travel with a Marguul guide.
 
-As a Marguul bugbear, you are savage and proud of it. The Marguul worship [[the Mockery]] and believe in victory by any means necessary: there is no such thing as honor on the battlefield. It’s certainly an unusual choice for a player character, but if you’ve taken a liking to a particular group of the small folk, you could be a powerful ally.
+As a Marguul bugbear, you are savage and proud of it. The Marguul worship [[The Mockery|the Mockery]] and believe in victory by any means necessary: there is no such thing as honor on the battlefield. It’s certainly an unusual choice for a player character, but if you’ve taken a liking to a particular group of the small folk, you could be a powerful ally.
 
 ### **The Heirs of Dhakaan**
 
-Though the [[Dhakaani Empire]] defeated the alien [[daelkyr]], the war left seeds of corruption strewn throughout the empire. As [[Dhakaan]] began to fall, a number of generals and governors gathered their forces and retreated into shelters deep within the earth, determined to preserve their civilization until the Empire could finally be restored. After thousands of years, their descendants have finally emerged, competing among themselves to determine which leader deserves the imperial crown. Once this is settled, they will turn to the conquest of [[Darguun]] and [[Khorvaire]].
+Though the [[Empire of Dhakaan|Dhakaani Empire]] defeated the alien [[daelkyr]], the war left seeds of corruption strewn throughout the empire. As [[Dhakaan]] began to fall, a number of generals and governors gathered their forces and retreated into shelters deep within the earth, determined to preserve their civilization until the Empire could finally be restored. After thousands of years, their descendants have finally emerged, competing among themselves to determine which leader deserves the imperial crown. Once this is settled, they will turn to the conquest of [[Darguun]] and [[Khorvaire]].
 
-The Dhakaani are far fewer in number than the Ghaal’dar; they had to carefully limit their population in the underground vaults they’ve dwelled in for the past age. However, they have held onto the martial discipline and techniques that allowed their ancestors to dominate the continent. Their weaponsmiths are superior even to the [[artificers]] of [[House Cannith]], and they are experts in the working of [[adamantine]] and other exotic metals. Anyone who presumes to look down upon goblinoids should be surprised by the skills of the Dhakaani.
+The Dhakaani are far fewer in number than the Ghaal’dar; they had to carefully limit their population in the underground vaults they’ve dwelled in for the past age. However, they have held onto the martial discipline and techniques that allowed their ancestors to dominate the continent. Their weaponsmiths are superior even to the [[Artificer|artificers]] of [[House Cannith]], and they are experts in the working of [[adamantine]] and other exotic metals. Anyone who presumes to look down upon goblinoids should be surprised by the skills of the Dhakaani.
 
-The Heirs of Dhakaan are an agnostic society and don’t have [[clerics]], [[paladins]], or [[druids]]. Their focus is on martial excellence, and their spiritual leaders are [[bards]], who tell tales of past glory. Among the Dhakaan, goblinoids work together. Hobgoblins are the strategists and commanders, typically having the skills of [[fighters]], [[bards]], or [[rangers]]. Bugbears cultivate a focused battle rage and are typically [[barbarians]]. [[Goblins]] are largely artisans and laborers, but exceptional goblins join the _khesh’dar_ (“silent folk”), learning the skills of [[rogues]], [[monks]], or [[rangers]]. The khesh’dar spread agents across the Five Nations, and one can never know when a city goblin might turn out to be an assassin.
+The Heirs of Dhakaan are an agnostic society and don’t have [[Cleric|clerics]], [[Paladin|paladins]], or [[Druid|druids]]. Their focus is on martial excellence, and their spiritual leaders are [[Bard|bards]], who tell tales of past glory. Among the Dhakaan, goblinoids work together. Hobgoblins are the strategists and commanders, typically having the skills of [[Fighter|fighters]], [[Bard|bards]], or [[Ranger|rangers]]. Bugbears cultivate a focused battle rage and are typically [[Barbarian|barbarians]]. Goblins are largely artisans and laborers, but exceptional goblins join the _khesh’dar_ (“silent folk”), learning the skills of [[Rogue|rogues]], [[Monk|monks]], or [[Ranger|rangers]]. The khesh’dar spread agents across the Five Nations, and one can never know when a city goblin might turn out to be an assassin.
 
 As an adventurer from a Dhakaani clan, consider why are you working with the other player characters? Are you a scout gathering information? Are you searching for allies to defeat a rival clan, or to support your own unlikely bid for the Imperial throne? Are you an exile? If so, do you hope to regain your position, or have you abandoned your ties to the Dhakaani?
 
@@ -70,11 +70,11 @@ Weight in pounds = 200 + (2d6 × your size modifier)
 
 **_Powerful Build._** You count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift.
 
-**_Sneaky._** You are proficient in the [Stealth](https://www.dndbeyond.com/sources/dnd/free-rules/playing-the-game#Skills) skill.
+**_Sneaky._** You are proficient in the Stealth skill.
 
-**_Surprise Attack._** If you [surprise](https://www.dndbeyond.com/sources/basic-rules/combat#Surprise) a creature and hit it with an attack on your first turn in combat, the attack deals an extra 2d6 damage to it. You can use this trait only once per combat.
+**_Surprise Attack._** If you surprise a creature and hit it with an attack on your first turn in combat, the attack deals an extra 2d6 damage to it. You can use this trait only once per combat.
 
-**_Languages._** You can speak, read, and write Common and Goblin.
+**_Languages._** You can speak, read, and write [[Languages of Eberron|Common]] and [[Languages of Eberron|Goblin]].
 
 #### **Goblin Traits**
 
@@ -100,9 +100,9 @@ Weight in pounds = 35 + your size modifier
 
 **_Fury of the Small._** When you damage a creature with an attack or a spell and the creature’s size is larger than yours, you can cause the attack or spell to deal extra damage to the creature. The extra damage equals your level. Once you use this trait, you can’t use it again until you finish a short or long rest.
 
-**_Nimble Escape._** You can take the [Disengage](https://www.dndbeyond.com/sources/dnd/free-rules/rules-glossary#DisengageAction) or [Hide](https://www.dndbeyond.com/sources/dnd/free-rules/rules-glossary#HideAction) action as a bonus action on each of your turns.
+**_Nimble Escape._** You can take the Disengage or Hide action as a bonus action on each of your turns.
 
-**_Languages._** You can speak, read, and write Common and Goblin.
+**_Languages._** You can speak, read, and write [[Languages of Eberron|Common]] and [[Languages of Eberron|Goblin]].
 
 #### **Hobgoblin Traits**
 
@@ -130,4 +130,4 @@ Weight in pounds = 110 + (2d4 × your size modifier)
 
 **_Saving Face._** Hobgoblins are careful not to show weakness in front of their allies, for fear of losing status among your allies. If you miss with an attack roll or fail an ability check or a saving throw, you can gain a bonus to the roll equal to the number of allies you can see within 30 feet of you (maximum bonus of +5). Once you use this trait, you can’t use it again until you finish a short or long rest.
 
-**_Languages._** You can speak, read, and write Common and Goblin.
+**_Languages._** You can speak, read, and write [[Languages of Eberron|Common]] and [[Languages of Eberron|Goblin]].
